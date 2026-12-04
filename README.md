@@ -4,6 +4,12 @@ I build web and desktop applications with TypeScript and use Python for research
 
 ## Selected work
 
+### [Mathematical Research Portfolio](https://github.com/aspher1/math-research-portfolio) · Formal proofs and exact experiments
+
+Python, C++, Lean 4. AI-assisted independent research with seven formal proof modules, 48,312 collision-seed experiments, and 90,613 group-label checks. Includes written proofs, pinned dependencies, an independent small-range search oracle, and documented historical computation.
+
+[Research overview](https://github.com/aspher1/math-research-portfolio) · [Verification evidence](https://github.com/aspher1/math-research-portfolio/blob/main/evidence/verification.json) · [Mathematical scope](https://github.com/aspher1/math-research-portfolio/blob/main/docs/research-status.md)
+
 ### [Rainlight](projects/anime-director-studio.md) · Desktop animation editor
 
 React, TypeScript, Electron. A 24 fps timeline with frame-by-frame navigation, drawing exposures, and shot review. The case study includes screenshots from the local editor and describes testing and its limits. Source is private.
