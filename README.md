@@ -4,7 +4,7 @@ I build web and desktop applications with TypeScript and use Python for research
 
 ## Selected work
 
-### [Mathematical Research Portfolio](https://github.com/aspher1/math-research-portfolio) · Formal proofs and exact experiments
+### [Exact Arithmetic Research](https://github.com/aspher1/math-research-portfolio) · Formal proofs and exact experiments
 
 Python, C++, Lean 4. AI-assisted independent research with seven formal proof modules, 48,312 collision-seed experiments, and 90,613 group-label checks. Includes written proofs, pinned dependencies, an independent small-range search oracle, and documented historical computation.
 
